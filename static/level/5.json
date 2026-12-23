@@ -1,0 +1,93 @@
+{
+  "wallColor": "#ffffff",
+  "floorColor": "#ffffff",
+  "ceilingColor": "#ffffff",
+  "wallHeight": 3.2,
+  "wallTexture": {
+    "type": "surface",
+    "material": "damask",
+    "colors": [
+      "#7d7a58",
+      "#a59a68",
+      "#5a4a30"
+    ],
+    "tileSize": 3.2,
+    "cells": [
+      8,
+      7
+    ],
+    "wear": 0.55,
+    "seed": 11
+  },
+  "wallRoughness": 1.0,
+  "floorTexture": {
+    "type": "surface",
+    "material": "planks",
+    "colors": [
+      "#8a5c36",
+      "#5e3c22",
+      "#4a3826"
+    ],
+    "tileSize": 3,
+    "cells": [
+      18,
+      2
+    ],
+    "wear": 0.5,
+    "seed": 7
+  },
+  "floorRoughness": 0.7,
+  "ceilingTexture": {
+    "type": "surface",
+    "material": "plaster",
+    "colors": [
+      "#a89d84",
+      "#867a64",
+      "#8a7452"
+    ],
+    "tileSize": 4,
+    "wear": 0.35,
+    "seed": 13
+  },
+  "ceilingRoughness": 1.0,
+  "trim": {
+    "color": "#3e2e1e",
+    "roughness": 0.5
+  },
+  "pictures": {
+    "frequency": 0.22,
+    "frameColor": "#332417"
+  },
+  "fog": {
+    "color": "#080706",
+    "density": 0.035
+  },
+  "doorFrequency": 0.15,
+  "ambientLight": 0.55,
+  "lightSpacing": 3,
+  "lightStyle": "ceiling-pendant",
+  "halfHeightPartitions": false,
+  "halfHeightColor": "#555555",
+  "halfHeightFrequency": 0.0,
+  "widerRooms": false,
+  "widerRoomFrequency": 0.0,
+  "openPlan": {
+    "clearings": 3,
+    "clearingSize": [
+      1,
+      1
+    ],
+    "wallRemoval": 0.18,
+    "pillarFrequency": 0
+  },
+  "shader": "film",
+  "flashlight": 1,
+  "shaderOptions": {
+    "grain": 0.35
+  },
+  "haze": 0.05,
+  "lightIntensity": 1.0,
+  "flickerFrequency": 0.2,
+  "deadLightFrequency": 0.1,
+  "exposure": 1.35
+}

@@ -1,0 +1,61 @@
+{
+  "wallColor": "#ffffff",
+  "floorColor": "#ffffff",
+  "ceilingColor": "#ffffff",
+  "wallTexture": {
+    "type": "surface",
+    "material": "plaster",
+    "colors": [
+      "#cfc6b4",
+      "#a08c74",
+      "#8f7450"
+    ],
+    "tileSize": 3,
+    "wear": 0.33,
+    "seed": 7
+  },
+  "wallRoughness": 1.0,
+  "floorTexture": {
+    "type": "surface",
+    "material": "concrete",
+    "colors": [
+      "#6b5644",
+      "#463628",
+      "#5a4a3a"
+    ],
+    "tileSize": 4,
+    "wear": 0.9,
+    "seed": 3
+  },
+  "floorRoughness": 0.72,
+  "ceilingTexture": {
+    "type": "surface",
+    "material": "plaster",
+    "colors": [
+      "#cfc7b4",
+      "#a08e76",
+      "#9a7c54"
+    ],
+    "tileSize": 4,
+    "wear": 0.38,
+    "seed": 13
+  },
+  "ceilingRoughness": 1.0,
+  "doorFrequency": 0.08,
+  "ambientLight": 0.25,
+  "lightSpacing": 8,
+  "lightStyle": "explorer",
+  "halfHeightPartitions": false,
+  "halfHeightColor": "#555555",
+  "halfHeightFrequency": 0.0,
+  "widerRooms": false,
+  "widerRoomFrequency": 0.0,
+  "fog": {
+    "color": "#040302",
+    "density": 0.03
+  },
+  "haze": 0.035,
+  "lightIntensity": 1.0,
+  "flickerFrequency": 0.12,
+  "exposure": 1.1
+}

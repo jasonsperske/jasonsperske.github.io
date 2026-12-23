@@ -1,0 +1,71 @@
+{
+  "wallColor": "#ffffff",
+  "floorColor": "#ffffff",
+  "ceilingColor": "#ffffff",
+  "ambientLight": 0.7,
+  "doorFrequency": 0,
+  "lightSpacing": 3,
+  "lightStyle": "fluorescent",
+  "halfHeightPartitions": false,
+  "halfHeightColor": "#ffffff",
+  "halfHeightFrequency": 0,
+  "widerRooms": false,
+  "widerRoomFrequency": 0,
+  "shader": "vhs",
+  "wallTexture": {
+    "type": "surface",
+    "material": "brick",
+    "colors": [
+      "#8696a6",
+      "#7a8996",
+      "#5f6b77"
+    ],
+    "tileSize": 3,
+    "cells": [
+      7,
+      15
+    ],
+    "wear": 0.12,
+    "seed": 4
+  },
+  "floorTexture": {
+    "type": "surface",
+    "material": "tile",
+    "colors": [
+      "#75797a",
+      "#54585a",
+      "#3a352f"
+    ],
+    "tileSize": 4,
+    "cells": [
+      12,
+      12
+    ],
+    "wear": 0.4,
+    "seed": 6
+  },
+  "ceilingTexture": {
+    "type": "surface",
+    "material": "ceiling-tile",
+    "colors": [
+      "#a5a8a5",
+      "#8c8f8e",
+      "#7a6a4a"
+    ],
+    "tileSize": 4,
+    "cells": [
+      6,
+      6
+    ],
+    "wear": 0.25,
+    "seed": 8
+  },
+  "floorRoughness": 0.5,
+  "fog": {
+    "color": "#060809",
+    "density": 0.022
+  },
+  "haze": 0.045,
+  "lightIntensity": 1.3,
+  "exposure": 1.5
+}

@@ -1,14 +1,71 @@
 {
-  "wallColor": "#8B4513",
-  "floorColor": "#2c1810",
-  "ceilingColor": "#1a0f08",
+  "wallColor": "#ffffff",
+  "floorColor": "#ffffff",
+  "ceilingColor": "#ffffff",
   "doorFrequency": 0.15,
-  "ambientLight": 0.02,
-  "lightSpacing": 12,
+  "ambientLight": 0.3,
+  "lightSpacing": 4,
   "halfHeightPartitions": true,
-  "halfHeightColor": "#6B3410",
+  "halfHeightColor": "#e0c8b8",
   "halfHeightFrequency": 0.25,
   "widerRooms": false,
   "widerRoomFrequency": 0.0,
-  "shader": "vhs"
+  "shader": "vhs",
+  "wallTexture": {
+    "type": "surface",
+    "material": "brick",
+    "colors": [
+      "#a07355",
+      "#75503a",
+      "#46342a"
+    ],
+    "tileSize": 3,
+    "cells": [
+      5,
+      7
+    ],
+    "wear": 0.95,
+    "seed": 21
+  },
+  "floorTexture": {
+    "type": "surface",
+    "material": "flagstone",
+    "colors": [
+      "#8a6e56",
+      "#655040",
+      "#352a20"
+    ],
+    "tileSize": 4,
+    "cells": [
+      5,
+      5
+    ],
+    "wear": 1.0,
+    "seed": 23
+  },
+  "ceilingTexture": {
+    "type": "surface",
+    "material": "brick",
+    "colors": [
+      "#6a4c38",
+      "#4a3426",
+      "#2a1d15"
+    ],
+    "tileSize": 3,
+    "cells": [
+      4,
+      8
+    ],
+    "wear": 1.0,
+    "seed": 29
+  },
+  "floorRoughness": 0.7,
+  "fog": {
+    "color": "#0a0403",
+    "density": 0.04
+  },
+  "haze": 0.05,
+  "lightIntensity": 1.6,
+  "flickerFrequency": 0.3,
+  "exposure": 1.5
 }

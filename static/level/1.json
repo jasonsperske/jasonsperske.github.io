@@ -1,13 +1,106 @@
 {
-  "wallColor": "#666666",
-  "floorColor": "#444444",
-  "ceilingColor": "#222222",
-  "doorFrequency": 0.1,
+  "wallColor": "#8d9299",
+  "floorColor": "#80858b",
+  "ceilingColor": "#80858b",
+  "wallHeight": 3,
+  "wallTexture": {
+    "type": "surface",
+    "material": "slate",
+    "colors": [
+      "#a3a8ae",
+      "#7d838a",
+      "#c6c9cb"
+    ],
+    "tileSize": 3,
+    "wear": 0.42,
+    "seed": 11
+  },
+  "floorTexture": {
+    "type": "surface",
+    "material": "slate",
+    "colors": [
+      "#a3a8ae",
+      "#7d838a",
+      "#c6c9cb"
+    ],
+    "tileSize": 4,
+    "wear": 0.25,
+    "seed": 7
+  },
+  "ceilingTexture": {
+    "type": "surface",
+    "material": "slate",
+    "colors": [
+      "#a3a8ae",
+      "#7d838a",
+      "#c6c9cb"
+    ],
+    "tileSize": 4,
+    "wear": 0.6,
+    "seed": 13
+  },
+  "wallRoughness": 1.0,
+  "floorRoughness": 0.95,
+  "ceilingRoughness": 1.0,
+  "chambers": [
+    {
+      "count": 2,
+      "size": [
+        8,
+        11
+      ],
+      "height": 32
+    },
+    {
+      "count": 3,
+      "size": [
+        3,
+        5
+      ],
+      "height": 20
+    },
+    {
+      "count": 8,
+      "size": [
+        1,
+        2
+      ],
+      "height": 9
+    }
+  ],
+  "carvings": 0.35,
+  "doorStyle": {
+    "color": "#15171a",
+    "plain": true,
+    "glow": 0
+  },
+  "fog": {
+    "color": "#000000",
+    "density": 0.045
+  },
+  "doorFrequency": 0.06,
   "ambientLight": 0.05,
   "lightSpacing": 8,
+  "lightStyle": "none",
   "halfHeightPartitions": false,
   "halfHeightColor": "#555555",
   "halfHeightFrequency": 0.0,
   "widerRooms": false,
-  "widerRoomFrequency": 0.0
+  "widerRoomFrequency": 0.0,
+  "openPlan": {
+    "clearings": 0,
+    "clearingSize": [
+      1,
+      1
+    ],
+    "wallRemoval": 0.06,
+    "pillarFrequency": 0
+  },
+  "shader": "film",
+  "flashlight": 1,
+  "exposure": 1.8,
+  "shaderOptions": {
+    "grain": 0.5
+  },
+  "flashlightSpill": 7
 }
