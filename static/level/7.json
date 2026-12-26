@@ -1,0 +1,83 @@
+{
+  "wallColor": "#ffffff",
+  "floorColor": "#ffffff",
+  "ceilingColor": "#ffffff",
+  "wallHeight": 3.6,
+  "wallTexture": {
+    "type": "surface",
+    "material": "ceramic",
+    "colors": ["#e9efec", "#a9b5b2", "#b9c9b4"],
+    "tileSize": 3.6,
+    "cells": [24, 24],
+    "wear": 0.3,
+    "seed": 17
+  },
+  "wallRoughness": 1.0,
+  "floorTexture": {
+    "type": "surface",
+    "material": "ceramic",
+    "colors": ["#e3eae7", "#9eaba8", "#b4c4ae"],
+    "tileSize": 3.6,
+    "cells": [24, 24],
+    "wear": 0.4,
+    "seed": 29
+  },
+  "floorRoughness": 0.7,
+  "ceilingTexture": {
+    "type": "surface",
+    "material": "ceramic",
+    "colors": ["#e6edea", "#b2bdba", "#c3cfbd"],
+    "tileSize": 3.6,
+    "cells": [24, 24],
+    "wear": 0.2,
+    "seed": 41
+  },
+  "ceilingRoughness": 1.0,
+  "fog": { "color": "#1d3436", "density": 0.012 },
+  "doorFrequency": 0.05,
+  "doorStyle": { "color": "#dfe6e4", "plain": true, "glow": 0.2 },
+  "ambientLight": 0.1,
+  "lightSpacing": 2,
+  "lightStyle": "skylight",
+  "lightGrid": true,
+  "halfHeightPartitions": false,
+  "halfHeightColor": "#ffffff",
+  "halfHeightFrequency": 0.0,
+  "widerRooms": false,
+  "widerRoomFrequency": 0.0,
+  "openPlan": {
+    "clearings": 3,
+    "clearingSize": [1, 1],
+    "wallRemoval": 0.12,
+    "pillarFrequency": 0.35,
+    "pillarSize": 0.8
+  },
+  "arches": 0.35,
+  "size": [31, 31],
+  "chambers": [
+    { "count": 2, "size": [10, 12], "height": 27, "cavern": true },
+    { "count": 1, "size": [9, 10], "height": 8, "lit": true },
+    { "count": 2, "size": [5, 7], "height": 7, "lit": true },
+    { "count": 3, "size": [3, 4], "height": 5.6, "lit": true }
+  ],
+  "tiers": { "count": 3, "drop": 4.5, "coverage": 0.6, "overlooks": 0.35 },
+  "slides": { "count": 5, "colors": ["#e8b92e", "#e8553f", "#2f78b7"], "tubes": 0.6 },
+  "tunnels": { "count": 11, "length": [6, 14], "floodFrequency": 0.4 },
+  "pools": {
+    "count": 13,
+    "size": [2, 6],
+    "depth": [0.9, 1.3],
+    "deepFrequency": 0.45,
+    "deepDepth": [4.5, 9],
+    "lit": 0.22,
+    "floods": 4,
+    "color": "#74e0e0"
+  },
+  "darkness": 0.45,
+  "flashlight": 0,
+  "haze": 0.008,
+  "lightIntensity": 1.1,
+  "flickerFrequency": 0.06,
+  "deadLightFrequency": 0.12,
+  "exposure": 1.2
+}
