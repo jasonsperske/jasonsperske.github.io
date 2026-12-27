@@ -1,0 +1,17 @@
+{
+  "hyperbolic": {
+    "cell": 4.4,
+    "rooms": 60,
+    "depth": 4,
+    "ledges": 0.34,
+    "stairs": 0.14,
+    "doors": 40,
+    "figures": 11
+  },
+  "fog": {"color": "#8f897b", "density": 0.04},
+  "flashlight": 0,
+  "exposure": 1.55,
+  "bloom": 0.3,
+  "shader": "film",
+  "shaderOptions": {"grain": 0.8}
+}
