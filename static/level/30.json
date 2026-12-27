@@ -1,0 +1,107 @@
+{
+  "wallColor": "#ffffff",
+  "floorColor": "#ffffff",
+  "ceilingColor": "#ffffff",
+  "wallRoughness": 1,
+  "floorRoughness": 1,
+  "ceilingRoughness": 1,
+  "halfHeightPartitions": false,
+  "halfHeightColor": "#ffffff",
+  "halfHeightFrequency": 0,
+  "widerRooms": false,
+  "widerRoomFrequency": 0,
+  "flashlight": 0.6,
+  "wallHeight": 3.4,
+  "size": [
+    25,
+    25
+  ],
+  "sky": {
+    "color": "#5a6684",
+    "stars": 0
+  },
+  "wallTexture": {
+    "type": "surface",
+    "material": "planks",
+    "colors": [
+      "#7f7a72",
+      "#6b665f",
+      "#c9d2dc"
+    ],
+    "tileSize": 3.4,
+    "wear": 0.5,
+    "seed": 231,
+    "cells": [
+      22,
+      1
+    ]
+  },
+  "floorTexture": {
+    "type": "surface",
+    "material": "snow",
+    "colors": [
+      "#dde6f0",
+      "#b9c6d8",
+      "#8a93a0"
+    ],
+    "tileSize": 4,
+    "wear": 0.12,
+    "seed": 233
+  },
+  "trim": {
+    "color": "#e8eef4",
+    "roughness": 0.9,
+    "crown": false
+  },
+  "doorStyle": {
+    "color": "#8a3a30",
+    "glow": 0.6
+  },
+  "snow": {
+    "amount": 1.7,
+    "footprints": true
+  },
+  "bend": {
+    "curve": 0.5,
+    "length": 34,
+    "uneven": 0.3
+  },
+  "props": {
+    "walls": 0.7,
+    "middles": 0.16,
+    "kinds": {
+      "snow-drift": 8,
+      "bins": 1.3,
+      "mailbox": 1.6,
+      "garden-bench": 1.2,
+      "snowman": 4,
+      "sled": 1.6,
+      "shrub": 0
+    }
+  },
+  "openPlan": {
+    "clearings": 9,
+    "clearingSize": [
+      1,
+      2
+    ],
+    "wallRemoval": 0.38,
+    "pillarFrequency": 0
+  },
+  "fog": {
+    "color": "#48526a",
+    "density": 0.03
+  },
+  "doorFrequency": 0.07,
+  "ambientLight": 0.55,
+  "lightSpacing": 8,
+  "lightStyle": "porch",
+  "lightIntensity": 1.2,
+  "flickerFrequency": 0.04,
+  "deadLightFrequency": 0.15,
+  "haze": 0.03,
+  "exposure": 1.2,
+  "sounds": [
+    "wind"
+  ]
+}

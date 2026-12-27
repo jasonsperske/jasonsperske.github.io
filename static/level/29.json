@@ -1,0 +1,120 @@
+{
+  "wallColor": "#ffffff",
+  "floorColor": "#ffffff",
+  "ceilingColor": "#ffffff",
+  "wallRoughness": 1,
+  "floorRoughness": 0.6,
+  "ceilingRoughness": 1,
+  "halfHeightPartitions": true,
+  "halfHeightColor": "#ffffff",
+  "halfHeightFrequency": 1,
+  "widerRooms": false,
+  "widerRoomFrequency": 0,
+  "flashlight": 0,
+  "wallHeight": 5.4,
+  "size": [
+    23,
+    23
+  ],
+  "wallTexture": {
+    "type": "surface",
+    "material": "plaster",
+    "colors": [
+      "#cfc6b2",
+      "#c2b8a2",
+      "#9f9478"
+    ],
+    "tileSize": 2.7,
+    "wear": 0.08,
+    "seed": 221
+  },
+  "floorTexture": {
+    "type": "surface",
+    "material": "planks",
+    "colors": [
+      "#a88a64",
+      "#977a55",
+      "#6a5438"
+    ],
+    "tileSize": 4,
+    "wear": 0.15,
+    "seed": 223,
+    "cells": [
+      16,
+      2
+    ]
+  },
+  "ceilingTexture": {
+    "type": "surface",
+    "material": "concrete",
+    "colors": [
+      "#3a3d40",
+      "#303336",
+      "#202224"
+    ],
+    "tileSize": 4,
+    "wear": 0.2,
+    "seed": 227
+  },
+  "trim": {
+    "color": "#e2dcca",
+    "roughness": 0.5,
+    "crown": false
+  },
+  "doorStyle": {
+    "color": "#e0dac8",
+    "glow": 0.3
+  },
+  "bend": {
+    "curve": 0.36,
+    "length": 32,
+    "uneven": 0.26
+  },
+  "props": {
+    "walls": 0.95,
+    "middles": 0.42,
+    "woodColor": "#a47c4c",
+    "kinds": {
+      "sofa": 5,
+      "bed": 5,
+      "kitchen-units": 3.5,
+      "wardrobe": 3,
+      "desk": 2.5,
+      "dining": 2.5,
+      "television": 2,
+      "bookcase": 2.5,
+      "nightstand": 1.5,
+      "torchiere": 1.5,
+      "plant": 1.5,
+      "recliner": 1.5,
+      "rug": 6,
+      "armchair": 4,
+      "price-tag": 6,
+      "flat-pack": 1.2
+    }
+  },
+  "openPlan": {
+    "clearings": 6,
+    "clearingSize": [
+      1,
+      1
+    ],
+    "wallRemoval": 0.24,
+    "pillarFrequency": 0.1,
+    "pillarSize": 0.4
+  },
+  "fog": {
+    "color": "#15161a",
+    "density": 0.014
+  },
+  "doorFrequency": 0.05,
+  "ambientLight": 0.3,
+  "lightSpacing": 2,
+  "lightStyle": "fluorescent",
+  "lightGrid": true,
+  "lightIntensity": 1.5,
+  "flickerFrequency": 0.03,
+  "deadLightFrequency": 0.35,
+  "haze": 0.02,
+  "exposure": 1.2
+}

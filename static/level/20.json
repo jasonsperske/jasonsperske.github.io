@@ -1,0 +1,116 @@
+{
+  "wallColor": "#ffffff",
+  "floorColor": "#ffffff",
+  "ceilingColor": "#ffffff",
+  "wallRoughness": 1,
+  "floorRoughness": 1,
+  "ceilingRoughness": 1,
+  "halfHeightPartitions": false,
+  "halfHeightColor": "#ffffff",
+  "halfHeightFrequency": 0,
+  "widerRooms": false,
+  "widerRoomFrequency": 0,
+  "flashlight": 0.7,
+  "wallHeight": 1.35,
+  "stoop": 0.8,
+  "size": [
+    27,
+    27
+  ],
+  "wallTexture": {
+    "type": "surface",
+    "material": "brick",
+    "colors": [
+      "#7d5446",
+      "#6a463b",
+      "#3a2f28"
+    ],
+    "tileSize": 1.35,
+    "wear": 0.7,
+    "seed": 131,
+    "cells": [
+      6,
+      12
+    ]
+  },
+  "floorTexture": {
+    "type": "surface",
+    "material": "snow",
+    "colors": [
+      "#5a4a3a",
+      "#43372b",
+      "#2c241c"
+    ],
+    "tileSize": 4,
+    "wear": 0.5,
+    "seed": 133
+  },
+  "ceilingTexture": {
+    "type": "surface",
+    "material": "planks",
+    "colors": [
+      "#7a6248",
+      "#65503a",
+      "#3a2e22"
+    ],
+    "tileSize": 4,
+    "wear": 0.6,
+    "seed": 137,
+    "cells": [
+      22,
+      1
+    ]
+  },
+  "joists": {
+    "every": 0.6,
+    "depth": 0.17,
+    "color": "#7d6548"
+  },
+  "doorStyle": {
+    "color": "#4a3a2a",
+    "glow": 0.5
+  },
+  "bend": {
+    "curve": 0.55,
+    "length": 24,
+    "uneven": 0.32
+  },
+  "props": {
+    "walls": 0.55,
+    "middles": 0.12,
+    "kinds": {
+      "pipes": 6,
+      "insulation": 3,
+      "paint-tins": 1.2,
+      "bricks": 4,
+      "suitcase": 0.7
+    }
+  },
+  "openPlan": {
+    "clearings": 5,
+    "clearingSize": [
+      1,
+      1
+    ],
+    "wallRemoval": 0.3,
+    "pillarFrequency": 0.55,
+    "pillarSize": 0.45
+  },
+  "fog": {
+    "color": "#040302",
+    "density": 0.05
+  },
+  "doorFrequency": 0.07,
+  "ambientLight": 0.02,
+  "lightSpacing": 9,
+  "lightStyle": "flush-mount",
+  "lightIntensity": 0.35,
+  "flickerFrequency": 0.15,
+  "deadLightFrequency": 0.1,
+  "flashlightSpill": 1.2,
+  "haze": 0.03,
+  "exposure": 1.35,
+  "sounds": [
+    "wind"
+  ]
+}

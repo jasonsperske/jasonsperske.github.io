@@ -1,0 +1,117 @@
+{
+  "wallColor": "#ffffff",
+  "floorColor": "#ffffff",
+  "ceilingColor": "#ffffff",
+  "wallRoughness": 1,
+  "floorRoughness": 0.4,
+  "ceilingRoughness": 1,
+  "halfHeightPartitions": false,
+  "halfHeightColor": "#ffffff",
+  "halfHeightFrequency": 0,
+  "widerRooms": false,
+  "widerRoomFrequency": 0,
+  "flashlight": 0.55,
+  "wallHeight": 3,
+  "size": [
+    23,
+    23
+  ],
+  "wallTexture": {
+    "type": "surface",
+    "material": "concrete",
+    "colors": [
+      "#8f979b",
+      "#7d868b",
+      "#555c60"
+    ],
+    "tileSize": 3,
+    "wear": 0.15,
+    "seed": 201
+  },
+  "floorTexture": {
+    "type": "surface",
+    "material": "tile",
+    "colors": [
+      "#8a9196",
+      "#7a8288",
+      "#4f565a"
+    ],
+    "tileSize": 3.6,
+    "wear": 0.25,
+    "seed": 203,
+    "cells": [
+      6,
+      6
+    ]
+  },
+  "ceilingTexture": {
+    "type": "surface",
+    "material": "ceiling-tile",
+    "colors": [
+      "#5f666a",
+      "#4e5559",
+      "#343a3d"
+    ],
+    "tileSize": 4,
+    "wear": 0.2,
+    "seed": 207,
+    "cells": [
+      6,
+      6
+    ]
+  },
+  "doorStyle": {
+    "color": "#3a4248",
+    "plain": true,
+    "glow": 0.1
+  },
+  "shy": 6.5,
+  "bend": {
+    "curve": 0.3,
+    "length": 36,
+    "uneven": 0.22
+  },
+  "props": {
+    "walls": 0.85,
+    "middles": 0.55,
+    "colors": [
+      "#27508a",
+      "#2a2a2a",
+      "#b08a2a"
+    ],
+    "kinds": {
+      "racks": 12,
+      "hvac-unit": 1.6,
+      "extinguisher": 0.8,
+      "rack-island": 9,
+      "crash-cart": 1.4,
+      "cable-drum": 1.4
+    }
+  },
+  "openPlan": {
+    "clearings": 7,
+    "clearingSize": [
+      1,
+      2
+    ],
+    "wallRemoval": 0.3,
+    "pillarFrequency": 0
+  },
+  "fog": {
+    "color": "#04070a",
+    "density": 0.02
+  },
+  "doorFrequency": 0.05,
+  "ambientLight": 0.3,
+  "lightSpacing": 2,
+  "lightStyle": "fluorescent",
+  "lightGrid": true,
+  "lightIntensity": 1.05,
+  "flickerFrequency": 0.03,
+  "deadLightFrequency": 0.1,
+  "haze": 0.035,
+  "exposure": 1.25,
+  "sounds": [
+    "hum"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "wallColor": "#ffffff",
+  "floorColor": "#ffffff",
+  "ceilingColor": "#ffffff",
+  "wallRoughness": 1,
+  "floorRoughness": 1,
+  "ceilingRoughness": 1,
+  "halfHeightPartitions": false,
+  "halfHeightColor": "#ffffff",
+  "halfHeightFrequency": 0,
+  "widerRooms": false,
+  "widerRoomFrequency": 0,
+  "flashlight": 1,
+  "wallHeight": 4.6,
+  "size": [
+    25,
+    25
+  ],
+  "sky": {
+    "color": "#131c33",
+    "scattered": true
+  },
+  "wallTexture": {
+    "type": "surface",
+    "material": "hedge",
+    "colors": [
+      "#24391f",
+      "#46602f",
+      "#5a4a2c"
+    ],
+    "tileSize": 2.3,
+    "wear": 0.35,
+    "seed": 161
+  },
+  "floorTexture": {
+    "type": "surface",
+    "material": "grass",
+    "colors": [
+      "#46632f",
+      "#304a26",
+      "#4a3d2c"
+    ],
+    "tileSize": 4,
+    "wear": 0.45,
+    "seed": 163
+  },
+  "doorStyle": {
+    "color": "#2c4438",
+    "glow": 0.5
+  },
+  "bend": {
+    "curve": 0.6,
+    "length": 28,
+    "uneven": 0.32
+  },
+  "restless": {
+    "share": 0.16,
+    "every": 3.5
+  },
+  "props": {
+    "walls": 0.22,
+    "middles": 0.16,
+    "kinds": {
+      "garden-bench": 3,
+      "stone-urn": 2.5,
+      "gnome": 1.6,
+      "topiary": 5,
+      "birdbath": 1.6,
+      "wheelbarrow": 1,
+      "shrub": 2
+    }
+  },
+  "openPlan": {
+    "clearings": 6,
+    "clearingSize": [
+      1,
+      1
+    ],
+    "wallRemoval": 0.1,
+    "pillarFrequency": 0
+  },
+  "fog": {
+    "color": "#0a1120",
+    "density": 0.02
+  },
+  "doorFrequency": 0.06,
+  "ambientLight": 0.06,
+  "lightSpacing": 8,
+  "lightStyle": "porch",
+  "lightIntensity": 1.6,
+  "flickerFrequency": 0.08,
+  "deadLightFrequency": 0.15,
+  "haze": 0.03,
+  "exposure": 1.6,
+  "sounds": [
+    "wind"
+  ]
+}

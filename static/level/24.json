@@ -1,0 +1,124 @@
+{
+  "wallColor": "#ffffff",
+  "floorColor": "#ffffff",
+  "ceilingColor": "#ffffff",
+  "wallRoughness": 0.7,
+  "floorRoughness": 0.45,
+  "ceilingRoughness": 1,
+  "halfHeightPartitions": false,
+  "halfHeightColor": "#ffffff",
+  "halfHeightFrequency": 0,
+  "widerRooms": false,
+  "widerRoomFrequency": 0,
+  "flashlight": 0,
+  "wallHeight": 2.9,
+  "size": [
+    23,
+    23
+  ],
+  "wallTexture": {
+    "type": "surface",
+    "material": "ceramic",
+    "colors": [
+      "#dfe6e0",
+      "#a9b5ae",
+      "#7d8a74"
+    ],
+    "tileSize": 2.9,
+    "wear": 0.35,
+    "seed": 171,
+    "cells": [
+      20,
+      20
+    ]
+  },
+  "floorTexture": {
+    "type": "surface",
+    "material": "ceramic",
+    "colors": [
+      "#7ba0a4",
+      "#5c7072",
+      "#4a5a50"
+    ],
+    "tileSize": 3,
+    "wear": 0.4,
+    "seed": 173,
+    "cells": [
+      28,
+      28
+    ]
+  },
+  "ceilingTexture": {
+    "type": "surface",
+    "material": "plaster",
+    "colors": [
+      "#cfd6d0",
+      "#b8c0b8",
+      "#8a9080"
+    ],
+    "tileSize": 4,
+    "wear": 0.5,
+    "seed": 177
+  },
+  "doorStyle": {
+    "color": "#5f8a94",
+    "plain": true,
+    "glow": 0.1
+  },
+  "lockers": 0.4,
+  "lockerColors": [
+    "#3f7f8c",
+    "#c26a4a",
+    "#d2b25a"
+  ],
+  "glassBlocks": 0.16,
+  "bell": {
+    "every": 95,
+    "dark": 18
+  },
+  "bend": {
+    "curve": 0.36,
+    "length": 30,
+    "uneven": 0.24
+  },
+  "props": {
+    "walls": 0.3,
+    "middles": 0.4,
+    "woodColor": "#a5835a",
+    "kinds": {
+      "towel-bin": 2,
+      "sinks": 4,
+      "hair-dryer": 2,
+      "bin": 1,
+      "locker-bench": 8,
+      "wet-floor": 1.6
+    }
+  },
+  "openPlan": {
+    "clearings": 5,
+    "clearingSize": [
+      1,
+      1
+    ],
+    "wallRemoval": 0.22,
+    "pillarFrequency": 0.08,
+    "pillarSize": 0.45
+  },
+  "fog": {
+    "color": "#0d1a1c",
+    "density": 0.018
+  },
+  "doorFrequency": 0.06,
+  "ambientLight": 0.4,
+  "lightSpacing": 2,
+  "lightStyle": "fluorescent",
+  "lightGrid": true,
+  "lightIntensity": 0.95,
+  "flickerFrequency": 0.08,
+  "deadLightFrequency": 0.25,
+  "haze": 0.045,
+  "exposure": 1.2,
+  "sounds": [
+    "pool"
+  ]
+}

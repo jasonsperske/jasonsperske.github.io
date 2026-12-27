@@ -1,0 +1,284 @@
+{
+  "wallColor": "#ffffff",
+  "floorColor": "#ffffff",
+  "ceilingColor": "#ffffff",
+  "wallRoughness": 0.6,
+  "floorRoughness": 0.6,
+  "ceilingRoughness": 1,
+  "halfHeightPartitions": false,
+  "halfHeightColor": "#ffffff",
+  "halfHeightFrequency": 0,
+  "widerRooms": false,
+  "widerRoomFrequency": 0,
+  "flashlight": 0,
+  "wallHeight": 3.3,
+  "size": [
+    25,
+    25
+  ],
+  "wallTexture": {
+    "type": "surface",
+    "material": "ceramic",
+    "colors": [
+      "#d8d2bc",
+      "#8f8a76",
+      "#5f5a44"
+    ],
+    "tileSize": 3.3,
+    "wear": 0.5,
+    "seed": 251,
+    "cells": [
+      22,
+      22
+    ]
+  },
+  "floorTexture": {
+    "type": "surface",
+    "material": "concrete",
+    "colors": [
+      "#7a766c",
+      "#66625a",
+      "#403c34"
+    ],
+    "tileSize": 4,
+    "wear": 0.5,
+    "seed": 253
+  },
+  "ceilingTexture": {
+    "type": "surface",
+    "material": "concrete",
+    "colors": [
+      "#8a867a",
+      "#767267",
+      "#4a463c"
+    ],
+    "tileSize": 4,
+    "wear": 0.5,
+    "seed": 257
+  },
+  "doorStyle": {
+    "color": "#6a3a2c",
+    "plain": true,
+    "glow": 0.2
+  },
+  "plan": {
+    "rows": [
+      ".........................",
+      ".........................",
+      ".........................",
+      ".........................",
+      ".........................",
+      ".........................",
+      ".........................",
+      ".####################....",
+      ".##TTTTTTTTTTTTTTTT##....",
+      ".##PPPPPPPPPPPPPPPP##....",
+      ".##PPPPPPPPPPPPPPPP##....",
+      ".##PPPPPPPPPPPPPPPP##....",
+      ".........................",
+      ".........................",
+      ".........................",
+      ".........................",
+      ".........................",
+      ".........................",
+      ".........................",
+      ".........................",
+      ".........................",
+      ".........................",
+      ".........................",
+      ".........................",
+      "........................."
+    ],
+    "unseen": [
+      "TP"
+    ],
+    "gaps": [
+      "P.3"
+    ],
+    "doors": [
+      "5,9,north",
+      "7,9,north",
+      "9,9,north",
+      "11,9,north",
+      "13,9,north",
+      "15,9,north"
+    ],
+    "heights": {
+      "P": 4.4,
+      "T": 4.4
+    },
+    "dark": "T",
+    "start": [
+      10,
+      10,
+      0
+    ]
+  },
+  "bend": {
+    "curve": 0.42,
+    "length": 34,
+    "uneven": 0.26,
+    "still": [
+      1,
+      7,
+      20,
+      5
+    ]
+  },
+  "train": {
+    "line": 9,
+    "from": 5,
+    "to": 17,
+    "every": 58,
+    "color": "#c2c0b4"
+  },
+  "props": {
+    "walls": 0.3,
+    "middles": 0.05,
+    "woodColor": "#6a4a30",
+    "place": [
+      [
+        "advert",
+        18,
+        32.11,
+        0,
+        0.13
+      ],
+      [
+        "advert",
+        30,
+        32.11,
+        0,
+        0.42
+      ],
+      [
+        "advert",
+        42,
+        32.11,
+        0,
+        0.67
+      ],
+      [
+        "advert",
+        54,
+        32.11,
+        0,
+        0.88
+      ],
+      [
+        "advert",
+        66,
+        32.11,
+        0,
+        0.31
+      ],
+      [
+        "bench",
+        22.5,
+        47.895,
+        180,
+        0.2
+      ],
+      [
+        "bench",
+        46,
+        47.895,
+        180,
+        0.7
+      ],
+      [
+        "map-board",
+        29,
+        47.895,
+        180,
+        0.4
+      ],
+      [
+        "vending",
+        40.6,
+        47.895,
+        180,
+        0.55
+      ],
+      [
+        "bin",
+        25.2,
+        47.895,
+        180,
+        0.3
+      ],
+      [
+        "bench",
+        70.5,
+        47.895,
+        180,
+        0.45
+      ],
+      [
+        "map-board",
+        62,
+        47.895,
+        180,
+        0.9
+      ],
+      [
+        "payphone",
+        13,
+        47.895,
+        180,
+        0.2
+      ],
+      [
+        "suitcase",
+        47.7,
+        45.6,
+        200,
+        0.62
+      ],
+      [
+        "bin",
+        73.4,
+        47.895,
+        180,
+        0.8
+      ]
+    ],
+    "kinds": {
+      "bench": 4,
+      "advert": 5,
+      "map-board": 2,
+      "bin": 2,
+      "payphone": 2,
+      "vending": 1,
+      "suitcase": 2,
+      "wet-floor": 1.5
+    }
+  },
+  "openPlan": {
+    "clearings": 3,
+    "clearingSize": [
+      1,
+      1
+    ],
+    "wallRemoval": 0.18,
+    "pillarFrequency": 0.2,
+    "pillarSize": 0.6
+  },
+  "fog": {
+    "color": "#0b0b09",
+    "density": 0.014
+  },
+  "doorFrequency": 0.04,
+  "ambientLight": 0.4,
+  "lightSpacing": 2,
+  "lightStyle": "fluorescent",
+  "lightGrid": true,
+  "lightIntensity": 2.4,
+  "flickerFrequency": 0.1,
+  "deadLightFrequency": 0.05,
+  "haze": 0.03,
+  "exposure": 1.2,
+  "sounds": [
+    "hum"
+  ]
+}
