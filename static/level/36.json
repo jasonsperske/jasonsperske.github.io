@@ -1,0 +1,122 @@
+{
+  "wallColor": "#ffffff",
+  "floorColor": "#ffffff",
+  "ceilingColor": "#ffffff",
+  "wallRoughness": 1,
+  "floorRoughness": 1,
+  "ceilingRoughness": 1,
+  "halfHeightPartitions": false,
+  "halfHeightColor": "#ffffff",
+  "halfHeightFrequency": 0,
+  "widerRooms": false,
+  "widerRoomFrequency": 0,
+  "flashlight": 0.6,
+  "wallHeight": 3,
+  "size": [
+    23,
+    23
+  ],
+  "negative": true,
+  "wallTexture": {
+    "type": "surface",
+    "material": "wallpaper",
+    "colors": [
+      "#dcd8d2",
+      "#c9c4bd",
+      "#8a8680"
+    ],
+    "tileSize": 3,
+    "wear": 0.4,
+    "seed": 291,
+    "cells": [
+      12,
+      10
+    ]
+  },
+  "floorTexture": {
+    "type": "surface",
+    "material": "carpet",
+    "colors": [
+      "#c8c4be",
+      "#aeaaa4",
+      "#7c7872"
+    ],
+    "tileSize": 4,
+    "wear": 0.4,
+    "seed": 293
+  },
+  "ceilingTexture": {
+    "type": "surface",
+    "material": "plaster",
+    "colors": [
+      "#e2e0dc",
+      "#d0cdc8",
+      "#9a968f"
+    ],
+    "tileSize": 4,
+    "wear": 0.3,
+    "seed": 297
+  },
+  "trim": {
+    "color": "#3a3836",
+    "roughness": 0.6
+  },
+  "doorStyle": {
+    "color": "#22201e",
+    "glow": 1
+  },
+  "bend": {
+    "curve": 0.42,
+    "length": 30,
+    "uneven": 0.28
+  },
+  "props": {
+    "walls": 0.5,
+    "middles": 0.14,
+    "woodColor": "#2a2624",
+    "colors": [
+      "#2c2a2a",
+      "#4a4646",
+      "#1c1a1a"
+    ],
+    "kinds": {
+      "sofa": 2,
+      "torchiere": 5,
+      "bookcase": 2,
+      "facing-chair": 3,
+      "desk": 1.5,
+      "plant": 1.5,
+      "armchair": 2,
+      "stray-chair": 2,
+      "vase": 1
+    }
+  },
+  "openPlan": {
+    "clearings": 6,
+    "clearingSize": [
+      1,
+      1
+    ],
+    "wallRemoval": 0.26,
+    "pillarFrequency": 0.05,
+    "pillarSize": 0.4
+  },
+  "fog": {
+    "color": "#c9c6c0",
+    "density": 0.03
+  },
+  "doorFrequency": 0.06,
+  "ambientLight": 0.12,
+  "lightSpacing": 2,
+  "lightStyle": "ceiling-pendant",
+  "lightGrid": true,
+  "lightIntensity": 1,
+  "flickerFrequency": 0.12,
+  "deadLightFrequency": 0.25,
+  "haze": 0,
+  "exposure": 0.95,
+  "bloom": 0.3,
+  "sounds": [
+    "wind"
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "wallColor": "#ffffff",
+  "floorColor": "#ffffff",
+  "ceilingColor": "#ffffff",
+  "wallRoughness": 1,
+  "floorRoughness": 1,
+  "ceilingRoughness": 1,
+  "halfHeightPartitions": false,
+  "halfHeightColor": "#ffffff",
+  "halfHeightFrequency": 0,
+  "widerRooms": false,
+  "widerRoomFrequency": 0,
+  "flashlight": 0,
+  "wallHeight": 4.2,
+  "size": [
+    31,
+    31
+  ],
+  "wallTexture": {
+    "type": "surface",
+    "material": "plaster",
+    "colors": [
+      "#d2d1c9",
+      "#c0bfb4",
+      "#b0ac9e"
+    ],
+    "tileSize": 4.2,
+    "wear": 0.08,
+    "seed": 111
+  },
+  "floorTexture": {
+    "type": "surface",
+    "material": "carpet",
+    "colors": [
+      "#5a6788",
+      "#726f8e",
+      "#3a4056"
+    ],
+    "tileSize": 4,
+    "wear": 0.35,
+    "seed": 113
+  },
+  "ceilingTexture": {
+    "type": "surface",
+    "material": "ceiling-tile",
+    "colors": [
+      "#cfd0ca",
+      "#b6b7af",
+      "#8f8a70"
+    ],
+    "tileSize": 4,
+    "wear": 0.25,
+    "seed": 117,
+    "cells": [
+      4,
+      4
+    ]
+  },
+  "trim": {
+    "color": "#6d7377",
+    "roughness": 0.35,
+    "crown": false
+  },
+  "doorStyle": {
+    "color": "#55606a",
+    "plain": true,
+    "glow": 0.15
+  },
+  "doorSigns": {
+    "text": [
+      "GATE 14"
+    ],
+    "color": "#f2b91c",
+    "ink": "#17191c",
+    "lit": 0.85,
+    "size": [
+      1.3,
+      0.4
+    ]
+  },
+  "bend": {
+    "curve": 0.5,
+    "length": 46,
+    "uneven": 0.3
+  },
+  "props": {
+    "walls": 0.5,
+    "middles": 0.26,
+    "woodColor": "#6d5a48",
+    "kinds": {
+      "beam-seats": 7,
+      "vending": 1.3,
+      "bin": 1.4,
+      "payphone": 1.2,
+      "plant": 1.2,
+      "check-in": 1.4,
+      "wheelchair": 0.8,
+      "back-to-back": 6,
+      "suitcase": 3,
+      "luggage-cart": 2,
+      "rope-barrier": 2.2,
+      "flight-board": 1.4
+    }
+  },
+  "shops": 0.3,
+  "signColors": [
+    "#c9d2d4",
+    "#b8502f",
+    "#2f6f7d",
+    "#c99a35"
+  ],
+  "fog": {
+    "color": "#12161d",
+    "density": 0.012
+  },
+  "doorFrequency": 0.05,
+  "ambientLight": 0.34,
+  "lightSpacing": 2,
+  "lightStyle": "fluorescent",
+  "lightGrid": true,
+  "lightIntensity": 1.7,
+  "flickerFrequency": 0.05,
+  "deadLightFrequency": 0.28,
+  "openPlan": {
+    "clearings": 11,
+    "clearingSize": [
+      1,
+      3
+    ],
+    "wallRemoval": 0.42,
+    "pillarFrequency": 0.12,
+    "pillarSize": 0.7
+  },
+  "haze": 0.03,
+  "exposure": 1.2,
+  "sounds": [
+    "hum",
+    "tannoy"
+  ]
+}

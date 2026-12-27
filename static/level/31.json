@@ -1,0 +1,396 @@
+{
+  "wallColor": "#ffffff",
+  "floorColor": "#ffffff",
+  "ceilingColor": "#ffffff",
+  "wallRoughness": 0.6,
+  "floorRoughness": 1,
+  "ceilingRoughness": 1,
+  "halfHeightPartitions": false,
+  "halfHeightColor": "#ffffff",
+  "halfHeightFrequency": 0,
+  "widerRooms": false,
+  "widerRoomFrequency": 0,
+  "flashlight": 0,
+  "wallHeight": 2.5,
+  "size": [
+    5,
+    44
+  ],
+  "sway": 1,
+  "trainWindows": 1,
+  "wallTexture": {
+    "type": "surface",
+    "material": "planks",
+    "colors": [
+      "#7a4a2c",
+      "#6a3e24",
+      "#3a2214"
+    ],
+    "tileSize": 2.5,
+    "wear": 0.1,
+    "seed": 241,
+    "cells": [
+      6,
+      1
+    ]
+  },
+  "floorTexture": {
+    "type": "surface",
+    "material": "carpet",
+    "colors": [
+      "#5a2428",
+      "#47202a",
+      "#2a1416"
+    ],
+    "tileSize": 4,
+    "wear": 0.3,
+    "seed": 243
+  },
+  "ceilingTexture": {
+    "type": "surface",
+    "material": "plaster",
+    "colors": [
+      "#cbb994",
+      "#b8a47e",
+      "#8a7450"
+    ],
+    "tileSize": 4,
+    "wear": 0.15,
+    "seed": 247
+  },
+  "trim": {
+    "color": "#a5804a",
+    "roughness": 0.35
+  },
+  "doorStyle": {
+    "color": "#5e3620",
+    "glow": 0.45
+  },
+  "doorNumbers": true,
+  "plan": {
+    "rows": [
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##",
+      "##C##"
+    ],
+    "doors": [
+      "2,1,west",
+      "2,4,west",
+      "2,6,west",
+      "2,9,west",
+      "2,13,west",
+      "2,15,west",
+      "2,18,west",
+      "2,21,west",
+      "2,24,west",
+      "2,26,west",
+      "2,29,west",
+      "2,33,west",
+      "2,35,west",
+      "2,38,west",
+      "2,41,west"
+    ],
+    "start": [
+      2,
+      20,
+      0
+    ]
+  },
+  "bend": {
+    "curve": 0.16,
+    "length": 80,
+    "uneven": 0,
+    "scale": [
+      0.42,
+      1
+    ],
+    "period": 20
+  },
+  "loop": {
+    "wrap": {
+      "from": 12,
+      "to": 32
+    }
+  },
+  "props": {
+    "walls": 0,
+    "middles": 0,
+    "place": [
+      [
+        "handrail",
+        8.11,
+        2,
+        -90,
+        0.5
+      ],
+      [
+        "fold-seat",
+        11.89,
+        12,
+        90,
+        0.3
+      ],
+      [
+        "extinguisher",
+        8.11,
+        14,
+        -90,
+        0.4
+      ],
+      [
+        "handrail",
+        8.11,
+        22,
+        -90,
+        0.5
+      ],
+      [
+        "suitcase",
+        8.9,
+        30,
+        -80,
+        0.37
+      ],
+      [
+        "handrail",
+        8.11,
+        34,
+        -90,
+        0.5
+      ],
+      [
+        "handrail",
+        8.11,
+        42,
+        -90,
+        0.5
+      ],
+      [
+        "fold-seat",
+        11.89,
+        48,
+        90,
+        0.3
+      ],
+      [
+        "extinguisher",
+        8.11,
+        50,
+        -90,
+        0.4
+      ],
+      [
+        "handrail",
+        8.11,
+        58,
+        -90,
+        0.5
+      ],
+      [
+        "fold-seat",
+        11.89,
+        68,
+        90,
+        0.3
+      ],
+      [
+        "handrail",
+        8.11,
+        70,
+        -90,
+        0.5
+      ],
+      [
+        "suitcase",
+        8.95,
+        70.4,
+        -100,
+        0.81
+      ],
+      [
+        "handrail",
+        8.11,
+        78,
+        -90,
+        0.5
+      ],
+      [
+        "handrail",
+        8.11,
+        82,
+        -90,
+        0.5
+      ],
+      [
+        "fold-seat",
+        11.89,
+        92,
+        90,
+        0.3
+      ],
+      [
+        "extinguisher",
+        8.11,
+        94,
+        -90,
+        0.4
+      ],
+      [
+        "handrail",
+        8.11,
+        102,
+        -90,
+        0.5
+      ],
+      [
+        "suitcase",
+        8.9,
+        110,
+        -80,
+        0.37
+      ],
+      [
+        "handrail",
+        8.11,
+        114,
+        -90,
+        0.5
+      ],
+      [
+        "handrail",
+        8.11,
+        122,
+        -90,
+        0.5
+      ],
+      [
+        "fold-seat",
+        11.89,
+        128,
+        90,
+        0.3
+      ],
+      [
+        "extinguisher",
+        8.11,
+        130,
+        -90,
+        0.4
+      ],
+      [
+        "handrail",
+        8.11,
+        138,
+        -90,
+        0.5
+      ],
+      [
+        "fold-seat",
+        11.89,
+        148,
+        90,
+        0.3
+      ],
+      [
+        "handrail",
+        8.11,
+        150,
+        -90,
+        0.5
+      ],
+      [
+        "suitcase",
+        8.95,
+        150.4,
+        -100,
+        0.81
+      ],
+      [
+        "handrail",
+        8.11,
+        158,
+        -90,
+        0.5
+      ],
+      [
+        "handrail",
+        8.11,
+        162,
+        -90,
+        0.5
+      ],
+      [
+        "fold-seat",
+        11.89,
+        172,
+        90,
+        0.3
+      ],
+      [
+        "extinguisher",
+        8.11,
+        174,
+        -90,
+        0.4
+      ]
+    ]
+  },
+  "fog": {
+    "color": "#100906",
+    "density": 0.05
+  },
+  "doorFrequency": 0,
+  "ambientLight": 0.28,
+  "lightSpacing": 2,
+  "lightStyle": "flush-mount",
+  "lightGrid": true,
+  "lightIntensity": 0.5,
+  "flickerFrequency": 0.05,
+  "deadLightFrequency": 0,
+  "haze": 0.03,
+  "exposure": 1.35,
+  "sounds": [
+    "rails"
+  ]
+}

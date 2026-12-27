@@ -1,0 +1,167 @@
+{
+  "wallColor": "#ffffff",
+  "floorColor": "#ffffff",
+  "ceilingColor": "#ffffff",
+  "wallRoughness": 1,
+  "floorRoughness": 0.6,
+  "ceilingRoughness": 1,
+  "halfHeightPartitions": false,
+  "halfHeightColor": "#ffffff",
+  "halfHeightFrequency": 0,
+  "widerRooms": false,
+  "widerRoomFrequency": 0,
+  "flashlight": 0,
+  "wallHeight": 2.6,
+  "size": [
+    14,
+    14
+  ],
+  "wallTexture": {
+    "type": "surface",
+    "material": "wallpaper",
+    "colors": [
+      "#a9b49a",
+      "#98a488",
+      "#6a6a4c"
+    ],
+    "tileSize": 2.6,
+    "wear": 0.25,
+    "seed": 281,
+    "cells": [
+      12,
+      10
+    ]
+  },
+  "floorTexture": {
+    "type": "surface",
+    "material": "planks",
+    "colors": [
+      "#96714a",
+      "#83603c",
+      "#543c26"
+    ],
+    "tileSize": 4,
+    "wear": 0.25,
+    "seed": 283,
+    "cells": [
+      16,
+      2
+    ]
+  },
+  "ceilingTexture": {
+    "type": "surface",
+    "material": "plaster",
+    "colors": [
+      "#d9d3c0",
+      "#c6bfa8",
+      "#978a66"
+    ],
+    "tileSize": 4,
+    "wear": 0.25,
+    "seed": 287
+  },
+  "trim": {
+    "color": "#e4dcc6",
+    "roughness": 0.45
+  },
+  "doorStyle": {
+    "color": "#e0d8c2",
+    "glow": 0.35
+  },
+  "plan": {
+    "rows": [
+      "..............",
+      "..............",
+      "..............",
+      "..............",
+      "..............",
+      ".....MMM......",
+      ".....MMM......",
+      ".....MMM......",
+      "..............",
+      "..............",
+      "..............",
+      "..............",
+      "..............",
+      ".............."
+    ],
+    "gaps": [
+      "M.4"
+    ],
+    "start": [
+      6,
+      7,
+      0
+    ]
+  },
+  "model": {
+    "x": 26,
+    "z": 25,
+    "y": 0.93,
+    "scale": 32
+  },
+  "bend": {
+    "curve": 0.42,
+    "length": 26,
+    "uneven": 0.3
+  },
+  "props": {
+    "walls": 0.72,
+    "middles": 0.3,
+    "woodColor": "#8a6238",
+    "place": [
+      [
+        "model-table",
+        26,
+        25,
+        0,
+        0.5
+      ]
+    ],
+    "kinds": {
+      "sofa": 3,
+      "recliner": 2,
+      "television": 2,
+      "bookcase": 3,
+      "desk": 2,
+      "dining": 2,
+      "bed": 2.5,
+      "wardrobe": 2,
+      "kitchen-units": 1.5,
+      "nightstand": 1.2,
+      "plant": 1.5,
+      "torchiere": 2,
+      "clock": 1.5,
+      "rug": 5,
+      "armchair": 2.5,
+      "vase": 1.5
+    }
+  },
+  "pictures": {
+    "frequency": 0.16,
+    "frameColor": "#6f5030"
+  },
+  "openPlan": {
+    "clearings": 3,
+    "clearingSize": [
+      1,
+      1
+    ],
+    "wallRemoval": 0.2,
+    "pillarFrequency": 0
+  },
+  "fog": {
+    "color": "#120e08",
+    "density": 0.022
+  },
+  "doorFrequency": 0.05,
+  "ambientLight": 0.32,
+  "lightSpacing": 2,
+  "lightStyle": "flush-mount",
+  "lightGrid": true,
+  "lightIntensity": 0.9,
+  "flickerFrequency": 0.05,
+  "deadLightFrequency": 0.3,
+  "haze": 0.02,
+  "exposure": 1.15
+}

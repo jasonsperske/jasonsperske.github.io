@@ -1,0 +1,123 @@
+{
+  "wallColor": "#ffffff",
+  "floorColor": "#ffffff",
+  "ceilingColor": "#ffffff",
+  "wallRoughness": 0.8,
+  "floorRoughness": 0.42,
+  "ceilingRoughness": 1,
+  "halfHeightPartitions": false,
+  "halfHeightColor": "#ffffff",
+  "halfHeightFrequency": 0,
+  "widerRooms": false,
+  "widerRoomFrequency": 0,
+  "flashlight": 0,
+  "wallHeight": 2.8,
+  "size": [
+    21,
+    21
+  ],
+  "wallTexture": {
+    "type": "surface",
+    "material": "tile",
+    "colors": [
+      "#d9d4c2",
+      "#c9b98a",
+      "#9a8f70"
+    ],
+    "tileSize": 2.8,
+    "wear": 0.25,
+    "seed": 191,
+    "cells": [
+      9,
+      9
+    ]
+  },
+  "floorTexture": {
+    "type": "surface",
+    "material": "tile",
+    "colors": [
+      "#c2bcaa",
+      "#7a9a94",
+      "#6a6454"
+    ],
+    "tileSize": 4,
+    "wear": 0.45,
+    "seed": 193,
+    "cells": [
+      12,
+      12
+    ]
+  },
+  "ceilingTexture": {
+    "type": "surface",
+    "material": "ceiling-tile",
+    "colors": [
+      "#d2cfc0",
+      "#bab6a4",
+      "#97854f"
+    ],
+    "tileSize": 4,
+    "wear": 0.4,
+    "seed": 197,
+    "cells": [
+      6,
+      6
+    ]
+  },
+  "trim": {
+    "color": "#5a7a78",
+    "roughness": 0.5,
+    "crown": false
+  },
+  "doorStyle": {
+    "color": "#c8c0a8",
+    "plain": true,
+    "glow": 0.2
+  },
+  "bend": {
+    "curve": 0.36,
+    "length": 32,
+    "uneven": 0.24
+  },
+  "props": {
+    "walls": 0.72,
+    "middles": 0.3,
+    "kinds": {
+      "washers": 12,
+      "waiting-chairs": 2,
+      "vending": 1,
+      "bin": 1,
+      "folding-table": 5,
+      "basket": 5,
+      "stray-chair": 1.5
+    }
+  },
+  "openPlan": {
+    "clearings": 5,
+    "clearingSize": [
+      1,
+      1
+    ],
+    "wallRemoval": 0.25,
+    "pillarFrequency": 0.04,
+    "pillarSize": 0.4
+  },
+  "fog": {
+    "color": "#14160f",
+    "density": 0.018
+  },
+  "doorFrequency": 0.05,
+  "ambientLight": 0.45,
+  "lightSpacing": 2,
+  "lightStyle": "fluorescent",
+  "lightGrid": true,
+  "lightIntensity": 1,
+  "flickerFrequency": 0.1,
+  "deadLightFrequency": 0.18,
+  "haze": 0.025,
+  "exposure": 1.2,
+  "sounds": [
+    "tumble",
+    "hum"
+  ]
+}

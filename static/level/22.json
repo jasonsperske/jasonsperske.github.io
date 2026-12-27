@@ -1,0 +1,119 @@
+{
+  "wallColor": "#ffffff",
+  "floorColor": "#ffffff",
+  "ceilingColor": "#ffffff",
+  "wallRoughness": 1,
+  "floorRoughness": 0.6,
+  "ceilingRoughness": 1,
+  "halfHeightPartitions": false,
+  "halfHeightColor": "#ffffff",
+  "halfHeightFrequency": 0,
+  "widerRooms": false,
+  "widerRoomFrequency": 0,
+  "flashlight": 1,
+  "wallHeight": 3.4,
+  "size": [
+    25,
+    25
+  ],
+  "wallTexture": {
+    "type": "surface",
+    "material": "wallpaper",
+    "colors": [
+      "#4f5a4a",
+      "#465041",
+      "#2d332a"
+    ],
+    "tileSize": 3.4,
+    "wear": 0.7,
+    "seed": 151,
+    "cells": [
+      14,
+      10
+    ]
+  },
+  "floorTexture": {
+    "type": "surface",
+    "material": "planks",
+    "colors": [
+      "#5a4632",
+      "#493826",
+      "#2c2218"
+    ],
+    "tileSize": 4,
+    "wear": 0.7,
+    "seed": 153,
+    "cells": [
+      20,
+      1
+    ]
+  },
+  "ceilingTexture": {
+    "type": "surface",
+    "material": "plaster",
+    "colors": [
+      "#8d8874",
+      "#79745f",
+      "#4d4736"
+    ],
+    "tileSize": 4,
+    "wear": 0.6,
+    "seed": 157
+  },
+  "trim": {
+    "color": "#3a2a1c",
+    "roughness": 0.4
+  },
+  "doorStyle": {
+    "color": "#3a2618",
+    "glow": 0.4
+  },
+  "bend": {
+    "curve": 0.36,
+    "length": 32,
+    "uneven": 0.25
+  },
+  "pools": {
+    "count": 0,
+    "floods": 0,
+    "everywhere": true,
+    "color": "#7fa89a",
+    "murk": 3.2
+  },
+  "props": {
+    "walls": 0.4,
+    "middles": 0.85,
+    "woodColor": "#4f3522",
+    "kinds": {
+      "wall-shelves": 6,
+      "card-catalogue": 1.2,
+      "low-shelves": 10,
+      "book-cart": 1.3,
+      "reading-table": 1.8
+    }
+  },
+  "openPlan": {
+    "clearings": 8,
+    "clearingSize": [
+      1,
+      2
+    ],
+    "wallRemoval": 0.4,
+    "pillarFrequency": 0.1,
+    "pillarSize": 0.5
+  },
+  "fog": {
+    "color": "#040605",
+    "density": 0.03
+  },
+  "doorFrequency": 0.05,
+  "ambientLight": 0.02,
+  "lightSpacing": 8,
+  "lightStyle": "none",
+  "flashlightSpill": 4,
+  "haze": 0,
+  "exposure": 1.7,
+  "sounds": [
+    "pool"
+  ]
+}

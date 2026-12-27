@@ -1,0 +1,212 @@
+{
+  "wallColor": "#ffffff",
+  "floorColor": "#ffffff",
+  "ceilingColor": "#ffffff",
+  "wallRoughness": 1,
+  "floorRoughness": 1,
+  "ceilingRoughness": 1,
+  "halfHeightPartitions": false,
+  "halfHeightColor": "#ffffff",
+  "halfHeightFrequency": 0,
+  "widerRooms": false,
+  "widerRoomFrequency": 0,
+  "flashlight": 0,
+  "wallHeight": 2.8,
+  "size": [
+    30,
+    20
+  ],
+  "wallTexture": {
+    "type": "surface",
+    "material": "plaster",
+    "colors": [
+      "#e8e4da",
+      "#d6d1c4",
+      "#a8a08c"
+    ],
+    "tileSize": 2.8,
+    "wear": 0.12,
+    "seed": 271
+  },
+  "floorTexture": {
+    "type": "surface",
+    "material": "carpet",
+    "colors": [
+      "#e0dcd2",
+      "#c4beb0",
+      "#8f887a"
+    ],
+    "tileSize": 4,
+    "wear": 0.35,
+    "seed": 273
+  },
+  "ceilingTexture": {
+    "type": "surface",
+    "material": "ceiling-tile",
+    "colors": [
+      "#dcd9cc",
+      "#c4c0b0",
+      "#9a8c60"
+    ],
+    "tileSize": 4,
+    "wear": 0.18,
+    "seed": 277,
+    "cells": [
+      6,
+      6
+    ]
+  },
+  "trim": {
+    "color": "#8a7a5e",
+    "roughness": 0.5,
+    "crown": false
+  },
+  "doorStyle": {
+    "color": "#6a4a30",
+    "glow": 0.3
+  },
+  "plan": {
+    "rows": [
+      "AAAAAAAAA#BBBBBBBBB#CCCCCCCCC#",
+      "AAAAAAAAA#BBBBBBBBB#CCCCCCCCC#",
+      "AAAAAAAAA#BBBBBBBBB#CCCCCCCCC#",
+      "AAAAAAAAA#BBBBBBBBB#CCCCCCCCC#",
+      "AAAAAAAAA#BBBBBBBBB#CCCCCCCCC#",
+      "AAAAAAAAA#BBBBBBBBB#CCCCCCCCC#",
+      "AAAAAAAAA#BBBBBBBBB#CCCCCCCCC#",
+      "AAAAAAAAA#BBBBBBBBB#CCCCCCCCC#",
+      "####L#########L#########L#####",
+      "##############################",
+      "DDDDDDDDD#EEEEEEEEE#FFFFFFFFF#",
+      "DDDDDDDDD#EEEEEEEEE#FFFFFFFFF#",
+      "DDDDDDDDD#EEEEEEEEE#FFFFFFFFF#",
+      "DDDDDDDDD#EEEEEEEEE#FFFFFFFFF#",
+      "DDDDDDDDD#EEEEEEEEE#FFFFFFFFF#",
+      "DDDDDDDDD#EEEEEEEEE#FFFFFFFFF#",
+      "DDDDDDDDD#EEEEEEEEE#FFFFFFFFF#",
+      "DDDDDDDDD#EEEEEEEEE#FFFFFFFFF#",
+      "####L#########L#########L#####",
+      "##############################"
+    ],
+    "loose": "ABCDEF",
+    "open": [
+      "AL",
+      "BL",
+      "CL",
+      "DL",
+      "EL",
+      "FL"
+    ],
+    "dark": "L",
+    "start": [
+      4,
+      5,
+      180
+    ],
+    "tints": {
+      "A": "#d9c06a,#b89a58,#f0e4b0",
+      "B": "#8a3030,#6a2028,#d8b890",
+      "C": "#8fd0cc,#5fa8ac,#d0f0ec",
+      "L": "#8f9290",
+      "D": "#a8b0b4,#68747c,#e0e4e4",
+      "E": "#3a3440,#2a2630,#4a4450",
+      "F": "#9ab07a,#70805a,#d8e0b8"
+    }
+  },
+  "bend": {
+    "curve": 0.34,
+    "length": 26,
+    "uneven": 0.22,
+    "period": 10,
+    "still": [
+      3,
+      7,
+      3,
+      2
+    ]
+  },
+  "elevator": {
+    "cars": [
+      [
+        4,
+        8
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        24,
+        8
+      ],
+      [
+        4,
+        18
+      ],
+      [
+        14,
+        18
+      ],
+      [
+        24,
+        18
+      ]
+    ],
+    "names": [
+      "L",
+      "5",
+      "12",
+      "9",
+      "-",
+      "2"
+    ]
+  },
+  "props": {
+    "walls": 0.42,
+    "middles": 0.12,
+    "kinds": {
+      "waiting-chairs": 2,
+      "plant": 3,
+      "ashtray-stand": 2,
+      "housekeeping-cart": 1,
+      "desk": 1,
+      "water-cooler": 1,
+      "torchiere": 1.5,
+      "sofa": 2,
+      "bin": 1,
+      "stray-chair": 2,
+      "suitcase": 2,
+      "magazine-table": 1.5
+    }
+  },
+  "openPlan": {
+    "clearings": 8,
+    "clearingSize": [
+      1,
+      1
+    ],
+    "wallRemoval": 0.25,
+    "pillarFrequency": 0
+  },
+  "pictures": {
+    "frequency": 0.12,
+    "frameColor": "#6a5030"
+  },
+  "fog": {
+    "color": "#100e0a",
+    "density": 0.022
+  },
+  "doorFrequency": 0.09,
+  "ambientLight": 0.4,
+  "lightSpacing": 2,
+  "lightStyle": "flush-mount",
+  "lightGrid": true,
+  "lightIntensity": 1.1,
+  "flickerFrequency": 0.06,
+  "deadLightFrequency": 0.16,
+  "haze": 0.025,
+  "exposure": 1.15,
+  "sounds": [
+    "hum"
+  ]
+}

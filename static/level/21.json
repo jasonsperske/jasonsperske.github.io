@@ -1,0 +1,114 @@
+{
+  "wallColor": "#ffffff",
+  "floorColor": "#ffffff",
+  "ceilingColor": "#ffffff",
+  "wallRoughness": 1,
+  "floorRoughness": 0.5,
+  "ceilingRoughness": 1,
+  "halfHeightPartitions": false,
+  "halfHeightColor": "#ffffff",
+  "halfHeightFrequency": 0,
+  "widerRooms": false,
+  "widerRoomFrequency": 0,
+  "flashlight": 0,
+  "wallHeight": 4,
+  "size": [
+    27,
+    27
+  ],
+  "wallTexture": {
+    "type": "surface",
+    "material": "plaster",
+    "colors": [
+      "#eceae4",
+      "#e6e3da",
+      "#e6e3da"
+    ],
+    "tileSize": 4,
+    "wear": 0,
+    "seed": 141
+  },
+  "floorTexture": {
+    "type": "surface",
+    "material": "planks",
+    "colors": [
+      "#b79a72",
+      "#a68960",
+      "#7a6040"
+    ],
+    "tileSize": 4,
+    "wear": 0.1,
+    "seed": 143,
+    "cells": [
+      18,
+      2
+    ]
+  },
+  "ceilingTexture": {
+    "type": "surface",
+    "material": "plaster",
+    "colors": [
+      "#e4e3de",
+      "#dcdad3",
+      "#dcdad3"
+    ],
+    "tileSize": 4,
+    "wear": 0,
+    "seed": 147
+  },
+  "trim": {
+    "color": "#d9d6cc",
+    "roughness": 0.5,
+    "crown": false
+  },
+  "doorStyle": {
+    "color": "#dcd9cf",
+    "plain": true,
+    "glow": 0
+  },
+  "pictures": {
+    "frequency": 0.86,
+    "frameColor": "#3a2c20",
+    "crowded": true
+  },
+  "bend": {
+    "curve": 0.42,
+    "length": 34,
+    "uneven": 0.24
+  },
+  "props": {
+    "walls": 0.1,
+    "middles": 0.3,
+    "woodColor": "#5a4632",
+    "kinds": {
+      "guard-chair": 3,
+      "leaning-canvas": 2,
+      "extinguisher": 1,
+      "plinth": 6,
+      "gallery-bench": 4,
+      "rope-barrier": 2
+    }
+  },
+  "openPlan": {
+    "clearings": 9,
+    "clearingSize": [
+      1,
+      1
+    ],
+    "wallRemoval": 0.2,
+    "pillarFrequency": 0
+  },
+  "fog": {
+    "color": "#8d8b84",
+    "density": 0.006
+  },
+  "doorFrequency": 0.05,
+  "ambientLight": 1.1,
+  "lightSpacing": 2,
+  "lightStyle": "skylight",
+  "lightGrid": true,
+  "lightIntensity": 0.85,
+  "flickerFrequency": 0,
+  "deadLightFrequency": 0,
+  "exposure": 1.1
+}

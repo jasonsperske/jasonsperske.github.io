@@ -1,0 +1,99 @@
+{
+  "wallColor": "#ffffff",
+  "floorColor": "#ffffff",
+  "ceilingColor": "#ffffff",
+  "wallRoughness": 1,
+  "floorRoughness": 1,
+  "ceilingRoughness": 1,
+  "halfHeightPartitions": false,
+  "halfHeightColor": "#ffffff",
+  "halfHeightFrequency": 0,
+  "widerRooms": false,
+  "widerRoomFrequency": 0,
+  "flashlight": 0,
+  "wallHeight": 3,
+  "wallTexture": {
+    "type": "surface",
+    "material": "concrete",
+    "colors": [
+      "#a7a69e",
+      "#8e8d85",
+      "#5f5a4e"
+    ],
+    "tileSize": 3,
+    "wear": 0.5,
+    "seed": 121
+  },
+  "floorTexture": {
+    "type": "surface",
+    "material": "concrete",
+    "colors": [
+      "#7f7d76",
+      "#6b6962",
+      "#45423a"
+    ],
+    "tileSize": 4,
+    "wear": 0.6,
+    "seed": 123
+  },
+  "ceilingTexture": {
+    "type": "surface",
+    "material": "concrete",
+    "colors": [
+      "#8f8d86",
+      "#7a7871",
+      "#55524a"
+    ],
+    "tileSize": 4,
+    "wear": 0.4,
+    "seed": 127
+  },
+  "doorStyle": {
+    "color": "#7a3028",
+    "plain": true,
+    "glow": 0.3
+  },
+  "layers": {
+    "storeys": 5,
+    "size": [
+      9,
+      9
+    ],
+    "stairs": 5,
+    "ramps": 0,
+    "pits": 2,
+    "pitSize": [
+      1,
+      2
+    ],
+    "overlooks": 1,
+    "openness": 0.12,
+    "wallFrequency": 0.35,
+    "gapFrequency": 0.05,
+    "irregularity": 1,
+    "hallways": 0,
+    "dimHallways": 0,
+    "crawls": 0,
+    "darkCorners": 1,
+    "darkSize": [
+      3,
+      6
+    ],
+    "furniture": 0,
+    "woodColor": "#8a2f24",
+    "railColor": "#7a3a2c"
+  },
+  "fog": {
+    "color": "#0b0c0c",
+    "density": 0.03
+  },
+  "doorFrequency": 0.05,
+  "ambientLight": 0.5,
+  "lightSpacing": 2,
+  "lightStyle": "fluorescent",
+  "flickerFrequency": 0.1,
+  "deadLightFrequency": 0.12,
+  "haze": 0.03,
+  "lightIntensity": 1.6,
+  "exposure": 1.35
+}
